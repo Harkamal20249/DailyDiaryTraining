@@ -1,9 +1,9 @@
 # Daily Industrial Training Diary – Cybersecurity
 
-**Student Name:** Harkamalpreet Kaur  
+**Student Name:** Harkamal Preet Kaur  
 **Branch:** Computer Science and Engineering (CSE)  
 **Branch Roll Number:** 2415097  
-**University Roll Number:** 243497  
+**University Roll Number:** 2434997  
 **Training Organisation:** Sensation Software Solutions, Mohali  
 **Training Domain:** Cybersecurity  
 **Training Duration:** Four weeks
@@ -27,7 +27,6 @@ Each entry contains topics covered, key concepts or commands, a suggested practi
 
 ### Day 01 – Kali Linux Introduction and Terminal Familiarisation
 
-**Date:** __________________
 
 **Topics covered**
 Introduction to Kali Linux and its use as a Linux distribution commonly used in cybersecurity education and testing. Became familiar with the desktop environment, terminal window, command prompt and the idea of executing commands through a shell.
@@ -52,7 +51,6 @@ Add a genuine image, if available, to `screenshots/Day-01/` and use the correct 
 
 ### Day 02 – Linux Directory Navigation
 
-**Date:** __________________
 
 **Topics covered**
 Studied how Linux organises files and directories in a hierarchical file system. Practised moving between directories and creating a separate practice location for file operations.
@@ -78,7 +76,7 @@ Add a genuine image, if available, to `screenshots/Day-02/` and use the correct 
 
 ### Day 03 – Linux File Creation and Viewing
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied common commands for creating, displaying and managing text files. Discussed the difference between creating an empty file and writing text into a file.
@@ -104,7 +102,7 @@ Add a genuine image, if available, to `screenshots/Day-03/` and use the correct 
 
 ### Day 04 – Linux Help and Manual Commands
 
-**Date:** __________________
+
 
 **Topics covered**
 Learned that Linux provides built-in help and manual pages for many commands. These resources help users understand syntax, options and command behaviour.
@@ -129,7 +127,7 @@ Add a genuine image, if available, to `screenshots/Day-04/` and use the correct 
 
 ### Day 05 – APT Package Management
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied APT, the package-management system used by Debian-based distributions such as Kali Linux. Learned the difference between refreshing package information and installing or upgrading software.
@@ -157,7 +155,7 @@ Add a genuine image, if available, to `screenshots/Day-05/` and use the correct 
 
 ### Day 06 – Linux Users and Groups
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied the Linux user and group model. Users represent accounts, while groups allow permissions to be managed for sets of users.
@@ -182,7 +180,7 @@ Add a genuine image, if available, to `screenshots/Day-06/` and use the correct 
 
 ### Day 07 – Linux File Permissions
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied the three basic permission types: read, write and execute. Learned that permissions can be considered for the file owner, group and other users.
@@ -208,7 +206,7 @@ Add a genuine image, if available, to `screenshots/Day-07/` and use the correct 
 
 ### Day 08 – File Ownership, Metadata and umask
 
-**Date:** __________________
+
 
 **Topics covered**
 Reviewed file ownership and metadata. Discussed how ownership and permission settings work together to control access, and how a default permission mask affects newly created files.
@@ -233,7 +231,7 @@ Add a genuine image, if available, to `screenshots/Day-08/` and use the correct 
 
 ### Day 09 – Linux Logs and Authentication Records
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied the purpose of system logs in troubleshooting, monitoring and security review. Introduced the `/var/log` directory and authentication-related log information.
@@ -258,7 +256,7 @@ Add a genuine image, if available, to `screenshots/Day-09/` and use the correct 
 
 ### Day 10 – Live Log Monitoring and SSH Introduction
 
-**Date:** __________________
+
 
 **Topics covered**
 Reviewed ways to monitor log activity and studied SSH as a protocol and tool for encrypted remote command-line access.
@@ -284,7 +282,6 @@ Add a genuine image, if available, to `screenshots/Day-10/` and use the correct 
 
 ### Day 11 – IPv4 and IPv6 Addressing
 
-**Date:** __________________
 
 **Topics covered**
 Studied the role of IP addresses in identifying network interfaces and enabling communication between devices. Introduced IPv4 and IPv6 and discussed their address formats.
@@ -309,7 +306,7 @@ Add a genuine image, if available, to `screenshots/Day-11/` and use the correct 
 
 ### Day 12 – Traditional IPv4 Classes and MAC Address
 
-**Date:** __________________
+
 
 **Topics covered**
 Reviewed the historical classful IPv4 model: Class A, B, C, D and E. Discussed the general intended use of the classes and the role of MAC addresses in local network delivery.
@@ -335,7 +332,7 @@ Add a genuine image, if available, to `screenshots/Day-12/` and use the correct 
 
 ### Day 13 – OSI Reference Model
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied the OSI model as a seven-layer framework for understanding network communication and troubleshooting.
@@ -364,7 +361,7 @@ Add a genuine image, if available, to `screenshots/Day-13/` and use the correct 
 
 ### Day 14 – Metasploitable 2 and Lab Safety
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied Metasploitable 2 as an intentionally vulnerable virtual machine designed for cybersecurity training. Discussed why vulnerable systems should be used only in controlled, isolated lab environments.
@@ -389,7 +386,7 @@ Add a genuine image, if available, to `screenshots/Day-14/` and use the correct 
 
 ### Day 15 – TryHackMe and OpenVPN
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied TryHackMe as a guided cybersecurity learning platform and OpenVPN as software used to establish VPN connections to designated learning environments.
@@ -414,8 +411,6 @@ Add a genuine image, if available, to `screenshots/Day-15/` and use the correct 
 
 ### Day 16 – RustScan Introduction
 
-**Date:** __________________
-
 **Topics covered**
 Introduced RustScan, a network port-scanning tool. Reviewed its project page on GitHub and discussed its role in identifying ports that may be accepting connections on an authorised target.
 
@@ -439,7 +434,6 @@ Add a genuine image, if available, to `screenshots/Day-16/` and use the correct 
 
 ### Day 17 – Archive Handling and SSH Review
 
-**Date:** __________________
 
 **Topics covered**
 Reviewed common archive formats used to distribute software and files, and revisited secure remote login using SSH.
@@ -464,7 +458,7 @@ Add a genuine image, if available, to `screenshots/Day-17/` and use the correct 
 
 ### Day 18 – VSFTPD and FTP Service
 
-**Date:** __________________
+
 
 **Topics covered**
 Introduced VSFTPD, short for Very Secure FTP Daemon, and studied its role as an FTP server program. Discussed file-transfer services and the security importance of service configuration.
@@ -489,7 +483,7 @@ Add a genuine image, if available, to `screenshots/Day-18/` and use the correct 
 
 ### Day 19 – Nmap and Telnet
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied Nmap as a network discovery and port-scanning tool and Telnet as a remote terminal protocol. Compared the security properties of Telnet and SSH.
@@ -514,7 +508,7 @@ Add a genuine image, if available, to `screenshots/Day-19/` and use the correct 
 
 ### Day 20 – Wireless Networking and Wi-Fi Security
 
-**Date:** __________________
+
 
 **Topics covered**
 Reviewed wireless networking concepts, wireless interface terminology and the importance of protecting Wi-Fi networks. Discussed that Linux interface names vary; `wlan0` is one possible name but is not universal.
@@ -539,7 +533,7 @@ Add a genuine image, if available, to `screenshots/Day-20/` and use the correct 
 
 ### Day 21 – Wireshark Packet Capture and Inspection
 
-**Date:** __________________
+
 
 **Topics covered**
 Studied Wireshark in greater depth as a network protocol analyser. Reviewed the ideas of packets, packet capture, packet lists and packet details.
@@ -565,7 +559,6 @@ Add a genuine image, if available, to `screenshots/Day-21/` and use the correct 
 
 ### Day 22 – Burp Suite and Web Traffic Inspection
 
-**Date:** __________________
 
 **Topics covered**
 Introduced Burp Suite as a platform used in web application security testing. Studied the basic idea of an intercepting proxy and the relationship between HTTP requests and responses.
@@ -590,8 +583,6 @@ Add a genuine image, if available, to `screenshots/Day-22/` and use the correct 
 ---
 
 ### Day 23 – Revision and Overall Training Review
-
-**Date:** __________________
 
 **Topics covered**
 Reviewed the main areas covered during the four-week training: Linux fundamentals, users and permissions, logs, networking, virtual lab environments, port-scanning concepts, remote access, packet analysis and web traffic inspection.
@@ -623,15 +614,6 @@ By the end of the training period, the topics covered provided an introduction t
 
 The four-week training provided an opportunity to connect classroom concepts with cybersecurity tools and laboratory workflows. The topics helped build familiarity with Linux, networking and the purpose of common security utilities. An important lesson throughout cybersecurity practice is to work only within an authorised scope, protect credentials and sensitive data, and document actual observations accurately.
 
-## Before Publishing on GitHub
-
-- Replace every blank date with the correct date from your records.
-- Check that the day-wise order matches your actual training as closely as possible.
-- Remove or rewrite any topic or practical activity that you did not cover.
-- Add genuine screenshots only; do not fabricate terminal output or scan results.
-- Make sure screenshot paths match your repository structure. If this file is stored in the repository root rather than inside a `Daily-Diary` folder, remove `../` from the image paths.
-- Never upload VPN profiles, passwords, private keys, access tokens, private traffic captures or confidential company information.
-- Use scanning and testing tools only on systems for which you have explicit permission.
 
 ## Tools and Topics Index
 
