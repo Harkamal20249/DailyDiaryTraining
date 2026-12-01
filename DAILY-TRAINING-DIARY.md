@@ -42,11 +42,6 @@ Open the terminal and run the three commands above. Observe the username, direct
 **Learning outcome**
 Basic command-line navigation is an important starting skill because many cybersecurity tools are operated from a terminal.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-01/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 01 training evidence](../screenshots/Day-01/evidence.png)
-
 ---
 
 ### Day 02 – Linux Directory Navigation
@@ -66,11 +61,6 @@ Create and enter a practice directory. Confirm the path before creating or delet
 
 **Learning outcome**
 Understood how to navigate the Linux file system and why it is useful to keep practice work in a dedicated directory.
-
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-02/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 02 training evidence](../screenshots/Day-02/evidence.png)
 
 ---
 
@@ -93,10 +83,6 @@ Use a practice file to test file creation, writing, appending and viewing. Remem
 **Learning outcome**
 Learned basic file handling and the importance of understanding redirection before using it on existing files.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-03/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 03 training evidence](../screenshots/Day-03/evidence.png)
 
 ---
 
@@ -118,10 +104,6 @@ Open the help information for a command and identify its purpose and at least on
 **Learning outcome**
 Understood how to consult local documentation instead of relying only on memorised commands.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-04/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 04 training evidence](../screenshots/Day-04/evidence.png)
 
 ---
 
@@ -146,10 +128,6 @@ Review package information before installing or removing software. Run administr
 **Learning outcome**
 Understood the role of package management in maintaining a Linux system and installing required tools.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-05/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 05 training evidence](../screenshots/Day-05/evidence.png)
 
 ---
 
@@ -171,10 +149,6 @@ Run the commands and compare the information they display. Do not change account
 **Learning outcome**
 Learned how to inspect account identity and group membership, which are relevant to access control.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-06/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 06 training evidence](../screenshots/Day-06/evidence.png)
 
 ---
 
@@ -197,11 +171,6 @@ Use a sample file in the practice directory. View its permissions before and aft
 **Learning outcome**
 Understood how Linux permissions help control who can read, modify or execute files.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-07/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 07 training evidence](../screenshots/Day-07/evidence.png)
-
 ---
 
 ### Day 08 – File Ownership, Metadata and umask
@@ -222,10 +191,6 @@ Inspect metadata for a practice file. Treat ownership-changing commands as admin
 **Learning outcome**
 Learned to inspect file metadata and gained an introductory understanding of ownership and default permission settings.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-08/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 08 training evidence](../screenshots/Day-08/evidence.png)
 
 ---
 
@@ -247,10 +212,6 @@ Identify log filenames present on the lab system. The exact files and permission
 **Learning outcome**
 Understood that logs provide a record of system activity and can help administrators investigate events.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-09/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 09 training evidence](../screenshots/Day-09/evidence.png)
 
 ---
 
@@ -273,10 +234,6 @@ Use only logs that you are allowed to access. Discuss SSH connection requirement
 **Learning outcome**
 Learned the basic purpose of live log monitoring and the role of SSH in remote administration.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-10/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 10 training evidence](../screenshots/Day-10/evidence.png)
 
 ---
 
@@ -296,11 +253,6 @@ Review examples of IPv4 and IPv6 notation from training material. Do not publish
 
 **Learning outcome**
 Understood the basic purpose and format differences between IPv4 and IPv6.
-
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-11/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 11 training evidence](../screenshots/Day-11/evidence.png)
 
 ---
 
@@ -322,11 +274,6 @@ Make a small revision table of the five traditional classes using your class not
 
 **Learning outcome**
 Learned the traditional IPv4 class categories and understood that MAC and IP addresses serve different purposes.
-
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-12/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 12 training evidence](../screenshots/Day-12/evidence.png)
 
 ---
 
@@ -352,11 +299,6 @@ Prepare the seven layers in order and associate each with its main responsibilit
 **Learning outcome**
 Developed a layered view of network communication and a framework for discussing network problems.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-13/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 13 training evidence](../screenshots/Day-13/evidence.png)
-
 ---
 
 ### Day 14 – Metasploitable 2 and Lab Safety
@@ -377,10 +319,8 @@ Review the lab topology and confirm the target is an approved training machine. 
 **Learning outcome**
 Understood the purpose of a deliberately vulnerable lab machine and the importance of safe lab isolation.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-14/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
 
-![Day 14 training evidence](../screenshots/Day-14/evidence.png)
+
 
 ---
 
@@ -402,10 +342,7 @@ Follow only the connection instructions provided for the training environment. N
 **Learning outcome**
 Learned how guided labs and VPN connectivity can support controlled cybersecurity practice.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-15/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
 
-![Day 15 training evidence](../screenshots/Day-15/evidence.png)
 
 ---
 
@@ -424,11 +361,6 @@ Document the installation or setup steps you actually followed. Do not add fabri
 
 **Learning outcome**
 Understood the general purpose of RustScan and how port discovery fits into a network assessment workflow.
-
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-16/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 16 training evidence](../screenshots/Day-16/evidence.png)
 
 ---
 
@@ -449,10 +381,6 @@ Identify the archive format before extracting it and review the destination dire
 **Learning outcome**
 Learned basic archive-handling concepts and reinforced the purpose of SSH.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-17/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 17 training evidence](../screenshots/Day-17/evidence.png)
 
 ---
 
@@ -474,11 +402,6 @@ Review the difference between a client and a server and discuss why exposed serv
 **Learning outcome**
 Understood the purpose of VSFTPD and why file-transfer services need security controls.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-18/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 18 training evidence](../screenshots/Day-18/evidence.png)
-
 ---
 
 ### Day 19 – Nmap and Telnet
@@ -499,10 +422,6 @@ Use Nmap only against a lab target explicitly approved by the trainer. Record th
 **Learning outcome**
 Learned the introductory purpose of Nmap and the security limitations of Telnet.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-19/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 19 training evidence](../screenshots/Day-19/evidence.png)
 
 ---
 
@@ -523,11 +442,6 @@ Record only the interface details and security concepts actually demonstrated in
 
 **Learning outcome**
 Developed introductory awareness of wireless interfaces and Wi-Fi security assessment boundaries.
-
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-20/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 20 training evidence](../screenshots/Day-20/evidence.png)
 
 ---
 
@@ -550,10 +464,6 @@ Use a permitted lab capture or sample capture file. Avoid collecting or sharing 
 **Learning outcome**
 Learned how packet analysis can help explain network communication and support troubleshooting and security monitoring.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-21/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 21 training evidence](../screenshots/Day-21/evidence.png)
 
 ---
 
@@ -575,10 +485,6 @@ Use a training application or authorised lab. Do not intercept traffic from othe
 **Learning outcome**
 Understood the introductory role of Burp Suite in observing web requests and responses.
 
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-22/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 22 training evidence](../screenshots/Day-22/evidence.png)
 
 ---
 
@@ -598,11 +504,6 @@ Use this entry to add genuine trainer feedback, questions you resolved and areas
 
 **Learning outcome**
 Consolidated the topics studied and identified the importance of continuous practice, documentation and responsible security testing.
-
-**Screenshot evidence**
-Add a genuine image, if available, to `screenshots/Day-23/` and use the correct relative path below. Remove this placeholder if you do not have a screenshot.
-
-![Day 23 training evidence](../screenshots/Day-23/evidence.png)
 
 ---
 
